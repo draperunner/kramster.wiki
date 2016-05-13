@@ -1,7 +1,12 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Stats API**
 
-### Stats
 Accumulated statistics for one or multiple exams based on reports.
+
+__Table of Contents:__
+* [Endpoints](#endpoints)
+* [Query Parameters](#query-parameters)
+* [Response](#response)
+* [Examples](#examples)
 
 #### Endpoints
 | Endpoint       | Returns stats for...
