@@ -1,6 +1,5 @@
 > [Wiki](Home) ▸ **API Reference**
 
-# API Reference
 The API has four parts: __Exams__, __Reports__, __Stats__, __List__. 
  
 You can use the _Exams_ part to get access to all the questions Kramster has to offer, and their answers.  
