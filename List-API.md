@@ -1,7 +1,11 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **List API**
 
-### List <a name="list"/>
 #### Endpoints
+__Table of Contents:__
+* [Endpoints](#endpoints)
+* [Query Parameters](#query-parameters)
+* [Response](#response)
+* [Examples](#examples)
 
 | Endpoint       | Returns an array of all...
 | ---------------|:------------
