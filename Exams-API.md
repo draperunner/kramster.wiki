@@ -1,7 +1,12 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Exams API**
 
-### Exams <a name="exams"/>
 An exam contains a bunch of questions and some meta data.
+
+__Table of Contents:__
+* [Endpoints](#Endpoints)
+* [Query Parameters](#Query Parameters)
+* [Response](#Response)
+* [Examples](#Examples)
 
 #### Endpoints:
 | Endpoint       | Returns exams for...
