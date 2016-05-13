@@ -1,7 +1,12 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Reports API**
 
-### Reports <a name="reports"/>
 When a user finishes an exam on Kramster, the results are saved as a Report.
+
+__Table of Contents:__
+* [Endpoints](#endpoints)
+* [Query Parameters](#query-parameters)
+* [Response](#response)
+* [Examples](#examples)
 
 #### Endpoints
 | Endpoint       | Returns reports for...
