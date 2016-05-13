@@ -3,10 +3,10 @@
 An exam contains a bunch of questions and some meta data.
 
 __Table of Contents:__
-* [Endpoints](#Endpoints)
-* [Query Parameters](#Query Parameters)
-* [Response](#Response)
-* [Examples](#Examples)
+* [Endpoints](#endpoints)
+* [Query Parameters](#query-parameters)
+* [Response](#response)
+* [Examples](#examples)
 
 #### Endpoints:
 | Endpoint       | Returns exams for...
