@@ -1,11 +1,14 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **List API**
 
-#### Endpoints
+The List API returns simple arrays of values, like names of schools, courses or exams.
+
 __Table of Contents:__
 * [Endpoints](#endpoints)
 * [Query Parameters](#query-parameters)
 * [Response](#response)
 * [Examples](#examples)
+
+#### Endpoints
 
 | Endpoint       | Returns an array of all...
 | ---------------|:------------
