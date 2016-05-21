@@ -44,6 +44,7 @@ The response from asking the Reports API will be in form of the following JSON o
         course: String,
         name: String
     },
+    createdAt: String // ISO 8601-formatted timestamp with timezone offset.
     score: Number,
     numQuestions: Number,
     percentage: Number,
