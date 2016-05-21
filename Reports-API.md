@@ -51,7 +51,6 @@ The response from asking the Reports API will be in form of the following JSON o
     grade: String
 }
 ```
-The **answers** array will contain the indexes of the correct answers in the **options** array.
 
 #### Examples
 Return all reports for The Norwegian University of Science and Technology (NTNU):  
