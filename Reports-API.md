@@ -59,5 +59,5 @@ Return all reports for The Norwegian University of Science and Technology (NTNU)
 Return the top ten reports for any exam:  
 [http://kramster.it/api/reports?sort=-percentage&limit=10](http://kramster.it/api/reports?sort=-percentage&limit=10)
 
-Return the best report for course TDT4136 at NTNU in 2015 (Norwegian time):  
-[http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2016-01-01&after=2014-12-31](http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2016-01-01&after=2014-12-31)
+Return the best report for course TDT4136 at NTNU in 2016 (Norwegian time):  
+[http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31](http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31)
