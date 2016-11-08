@@ -1,4 +1,4 @@
-WCG JSON API
+Kramster API
 ===============
 
 - [[Home]] 
