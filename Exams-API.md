@@ -65,13 +65,13 @@ PS! If the `random` parameter is set to true, the response will only contain an 
 
 #### Examples
 Return all exams from The Norwegian University of Science and Technology (NTNU):  
-[https://kramster.it/api/exams/ntnu](http://kramster.it/api/exams/ntnu)  
+[https://kramster.it/api/exams/ntnu](https://kramster.it/api/exams/ntnu)  
 ```curl 'https://kramster.it/api/exams/ntnu'```
 
 Return True/False exams from The Norwegian University of Science and Technology (NTNU):  
-[https://kramster.it/api/exams/ntnu?mode=tf](http://kramster.it/api/exams/ntnu?mode=tf)  
+[https://kramster.it/api/exams/ntnu?mode=tf](https://kramster.it/api/exams/ntnu?mode=tf)  
 ```curl 'https://kramster.it/api/exams/ntnu?mode=tf'```
 
 Return 20 random questions from The Norwegian University of Science and Technology (NTNU):  
-[https://kramster.it/api/exams/ntnu?random=true&limit=20](http://kramster.it/api/exams/ntnu?random=true&limit=20)  
+[https://kramster.it/api/exams/ntnu?random=true&limit=20](https://kramster.it/api/exams/ntnu?random=true&limit=20)  
 ```curl 'https://kramster.it/api/exams/ntnu?random=true&limit=20'```
