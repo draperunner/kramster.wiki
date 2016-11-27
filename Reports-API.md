@@ -11,10 +11,10 @@ __Table of Contents:__
 #### Endpoints
 | Endpoint       | Returns reports for...
 | ---------------|:------------
-| `GET http://kramster.it/api/reports` | All schools and courses.
-| `GET http://kramster.it/api/reports/:school` | A given school. School parameter can either be a full school name or an abbreviation.
-| `GET http://kramster.it/api/reports/:school/:course` | A given course at a given school. Course parameter can either be a full course name or a course code.
-| `GET http://kramster.it/api/reports/:school/:course/:exam` | A specific exam for a given course at a given school. Full name of exam must be given.
+| `GET https://kramster.it/api/reports` | All schools and courses.
+| `GET https://kramster.it/api/reports/:school` | A given school. School parameter can either be a full school name or an abbreviation.
+| `GET https://kramster.it/api/reports/:school/:course` | A given course at a given school. Course parameter can either be a full course name or a course code.
+| `GET https://kramster.it/api/reports/:school/:course/:exam` | A specific exam for a given course at a given school. Full name of exam must be given.
 
 PS! In addition to a valid exam name, the `:exam` parameter can also be `random` or `all`.
 
@@ -54,13 +54,13 @@ The response from asking the Reports API will be in form of the following JSON o
 
 #### Examples
 Return all reports for The Norwegian University of Science and Technology (NTNU):  
-[http://kramster.it/api/reports/ntnu](http://kramster.it/api/reports/ntnu)  
-```curl 'http://kramster.it/api/reports/ntnu'``` 
+[https://kramster.it/api/reports/ntnu](http://kramster.it/api/reports/ntnu)  
+```curl 'https://kramster.it/api/reports/ntnu'``` 
 
 Return the top ten reports for any exam:  
-[http://kramster.it/api/reports?sort=-percentage&limit=10](http://kramster.it/api/reports?sort=-percentage&limit=10)  
-```curl 'http://kramster.it/api/reports?sort=-percentage&limit=10'```
+[https://kramster.it/api/reports?sort=-percentage&limit=10](http://kramster.it/api/reports?sort=-percentage&limit=10)  
+```curl 'https://kramster.it/api/reports?sort=-percentage&limit=10'```
 
 Return the best report for course TDT4136 at NTNU in 2016 (Norwegian time):  
-[http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31](http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31)  
-```curl 'http://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31'```
+[https://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31](https://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31)  
+```curl 'https://kramster.it/api/reports/ntnu/tdt4136?sort=-percentage&limit=1&before=2017-01-01&after=2015-12-31'```
