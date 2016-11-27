@@ -54,11 +54,11 @@ The response from asking the Reports API will be in form of the following JSON o
 
 #### Examples
 Return all reports for The Norwegian University of Science and Technology (NTNU):  
-[https://kramster.it/api/reports/ntnu](http://kramster.it/api/reports/ntnu)  
+[https://kramster.it/api/reports/ntnu](https://kramster.it/api/reports/ntnu)  
 ```curl 'https://kramster.it/api/reports/ntnu'``` 
 
 Return the top ten reports for any exam:  
-[https://kramster.it/api/reports?sort=-percentage&limit=10](http://kramster.it/api/reports?sort=-percentage&limit=10)  
+[https://kramster.it/api/reports?sort=-percentage&limit=10](https://kramster.it/api/reports?sort=-percentage&limit=10)  
 ```curl 'https://kramster.it/api/reports?sort=-percentage&limit=10'```
 
 Return the best report for course TDT4136 at NTNU in 2016 (Norwegian time):  
