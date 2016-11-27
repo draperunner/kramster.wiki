@@ -11,10 +11,10 @@ __Table of Contents:__
 #### Endpoints:
 | Endpoint       | Returns exams for...
 | ---------------|:------------
-| `GET http://kramster.it/api/exams` | All schools and courses.
-| `GET http://kramster.it/api/exams/:school` | A given school. School parameter can either be a full school name or an abbreviation.
-| `GET http://kramster.it/api/exams/:school/:course` | A given course at a given school. Course parameter can either be a full course name or a course code.
-| `GET http://kramster.it/api/exams/:school/:course/:name` | A specific exam for a given course at a given school. Full name of exam must be given.
+| `GET https://kramster.it/api/exams` | All schools and courses.
+| `GET https://kramster.it/api/exams/:school` | A given school. School parameter can either be a full school name or an abbreviation.
+| `GET https://kramster.it/api/exams/:school/:course` | A given course at a given school. Course parameter can either be a full course name or a course code.
+| `GET https://kramster.it/api/exams/:school/:course/:name` | A specific exam for a given course at a given school. Full name of exam must be given.
 
 #### Query Parameters
 All above endpoints can be given the following query parameters:
@@ -65,13 +65,13 @@ PS! If the `random` parameter is set to true, the response will only contain an 
 
 #### Examples
 Return all exams from The Norwegian University of Science and Technology (NTNU):  
-[http://kramster.it/api/exams/ntnu](http://kramster.it/api/exams/ntnu)  
+[https://kramster.it/api/exams/ntnu](http://kramster.it/api/exams/ntnu)  
 ```curl 'http://kramster.it/api/exams/ntnu'```
 
 Return True/False exams from The Norwegian University of Science and Technology (NTNU):  
-[http://kramster.it/api/exams/ntnu?mode=tf](http://kramster.it/api/exams/ntnu?mode=tf)  
+[https://kramster.it/api/exams/ntnu?mode=tf](http://kramster.it/api/exams/ntnu?mode=tf)  
 ```curl 'http://kramster.it/api/exams/ntnu?mode=tf'```
 
 Return 20 random questions from The Norwegian University of Science and Technology (NTNU):  
-[http://kramster.it/api/exams/ntnu?random=true&limit=20](http://kramster.it/api/exams/ntnu?random=true&limit=20)  
+[https://kramster.it/api/exams/ntnu?random=true&limit=20](http://kramster.it/api/exams/ntnu?random=true&limit=20)  
 ```curl 'http://kramster.it/api/exams/ntnu?random=true&limit=20'```
