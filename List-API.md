@@ -34,11 +34,11 @@ The response is an array of strings:
 ### Examples
 Return all existing schools  
 [https://kramster.it/api/list/schools](https://kramster.it/api/list/schools)  
-```curl 'http://kramster.it/api/list/schools'```
+```curl 'https://kramster.it/api/list/schools'```
 
 Return all courses at NTNU:  
 [https://kramster.it/api/list/courses/ntnu](https://kramster.it/api/list/courses/ntnu)  
-```curl 'http://kramster.it/api/list/courses/ntnu'```
+```curl 'https://kramster.it/api/list/courses/ntnu'```
 
 Return all exams for the course TDT4136 at NTNU:  
 [https://kramster.it/api/list/exams/ntnu/tdt4136](https://kramster.it/api/list/exams/ntnu/tdt4136)  
