@@ -12,12 +12,12 @@ __Table of Contents:__
 
 | Endpoint       | Returns an array of all...
 | ---------------|:------------
-| `GET http://kramster.it/api/list/schools` | Distinct school names.
-| `GET http://kramster.it/api/list/courses` | Distinct course names.
-| `GET http://kramster.it/api/list/courses/:school` | Course names at a given school.
-| `GET http://kramster.it/api/list/exams` | Distinct names of exams.
-| `GET http://kramster.it/api/list/exams/:school` | Distinct names of the exams at a given school.
-| `GET http://kramster.it/api/list/exams/:school/:course` | Names of the exams for a given course at a given school.
+| `GET https://kramster.it/api/list/schools` | Distinct school names.
+| `GET https://kramster.it/api/list/courses` | Distinct course names.
+| `GET https://kramster.it/api/list/courses/:school` | Course names at a given school.
+| `GET https://kramster.it/api/list/exams` | Distinct names of exams.
+| `GET https://kramster.it/api/list/exams/:school` | Distinct names of the exams at a given school.
+| `GET https://kramster.it/api/list/exams/:school/:course` | Names of the exams for a given course at a given school.
 
 #### Query Parameters
 | Key   | Allowed values   | Default value/behavior (if omitted) | Description
@@ -33,13 +33,13 @@ The response is an array of strings:
 
 ### Examples
 Return all existing schools  
-[http://kramster.it/api/list/schools](http://kramster.it/api/list/schools)  
+[https://kramster.it/api/list/schools](https://kramster.it/api/list/schools)  
 ```curl 'http://kramster.it/api/list/schools'```
 
 Return all courses at NTNU:  
-[http://kramster.it/api/list/courses/ntnu](http://kramster.it/api/list/courses/ntnu)  
+[https://kramster.it/api/list/courses/ntnu](https://kramster.it/api/list/courses/ntnu)  
 ```curl 'http://kramster.it/api/list/courses/ntnu'```
 
 Return all exams for the course TDT4136 at NTNU:  
-[http://kramster.it/api/list/exams/ntnu/tdt4136](http://kramster.it/api/list/exams/ntnu/tdt4136)  
-```curl 'http://kramster.it/api/list/exams/ntnu/tdt4136'```
+[https://kramster.it/api/list/exams/ntnu/tdt4136](https://kramster.it/api/list/exams/ntnu/tdt4136)  
+```curl 'https://kramster.it/api/list/exams/ntnu/tdt4136'```
