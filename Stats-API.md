@@ -44,7 +44,7 @@ The response from asking the Stats API will be in form of the following JSON obj
 
 #### Examples
 Return stats for NTNU:  
-[https://kramster.it/api/stats/ntnu/](http://kramster.it/api/stats/ntnu)
+[https://kramster.it/api/stats/ntnu/](https://kramster.it/api/stats/ntnu)
 
 Return stats for course TDT4136 at NTNU:  
-[https://kramster.it/api/stats/ntnu/tdt4136](http://kramster.it/api/stats/ntnu/tdt4136)
+[https://kramster.it/api/stats/ntnu/tdt4136](https://kramster.it/api/stats/ntnu/tdt4136)
