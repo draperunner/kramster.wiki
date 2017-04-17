@@ -49,7 +49,7 @@ The response from asking the Exams API will be an array containing objects of th
 ```
 The **answers** array will contain the indexes of the correct answers in the **options** array.
 The questions might contain HTML. Images are base64 encoded and embedded in the question string as HTML img elements.
-Mathematical equations are embedded as MathJax equations.
+Mathematical equations are embedded as KaTeX equations.
 
 PS! If the `random` parameter is set to true, the response will only contain an array of question objects:
 ```javascript
