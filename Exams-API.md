@@ -33,15 +33,24 @@ The response from asking the Exams API will be an array containing objects of th
 ```javascript
 [
     {
-        _id: ObjectId,
+        _id: String,
         school: String,
         course: String,
         name: String,
         mode: String,
         questions: [{
+            _id: String,
             question: String,
             options: [String],
-            answers: [Number]
+            answers: [Number],
+            history: [{
+                givenAnswer: String,
+                wasCorrect: Boolean
+            }],
+            stats: {
+                totalAnswers: Number,
+                totalCorrect: Number
+            }
         }]
     },
     ...
@@ -54,10 +63,17 @@ Mathematical equations are embedded as KaTeX equations.
 PS! If the `random` parameter is set to true, the response will only contain an array of question objects:
 ```javascript
 [
-    {
-        question: String,
-        options: [String],
-        answers: [Number]
+    _id: String,
+    question: String,
+    options: [String],
+    answers: [Number],
+    history: [{
+        givenAnswer: String,
+        wasCorrect: Boolean
+    }],
+    stats: {
+        totalAnswers: Number,
+        totalCorrect: Number
     },
     ...
 ]
