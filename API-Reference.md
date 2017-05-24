@@ -8,6 +8,8 @@ Use this for detailed analysis of how well the Kramster users do.
 The _Stats_ part is for getting some standard cumulated statistics based on the reports.   
 The _List_ part is for getting a string array of names of schools, courses or exams.
 
+PS! The API might change at any time.
+
 If you encounter any problems or have any questions regarding the API, please [contact me](mailto:matsbyr@gmail.com) or open an issue on GitHub.
 
 __Table of Contents__:
