@@ -43,6 +43,7 @@ The response from asking the Exams API will be an array containing objects of th
             question: String,
             options: [String],
             answers: [Number],
+            explanation: String,
             history: [{
                 givenAnswer: String,
                 wasCorrect: Boolean
@@ -67,6 +68,7 @@ PS! If the `random` parameter is set to true, the response will only contain an 
     question: String,
     options: [String],
     answers: [Number],
+    explanation: String,
     history: [{
         givenAnswer: String,
         wasCorrect: Boolean
