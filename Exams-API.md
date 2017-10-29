@@ -2,6 +2,8 @@
 
 An exam contains a bunch of questions and some meta data.
 
+**PS! The Age of Computers exams (of TDT4160 Datamaskiner grunnkurs) are served with permission from Prof. Lasse Natvig from NTNU. You may not use these exams without permission from Natvig.**
+
 __Table of Contents:__
 * [Endpoints](#endpoints)
 * [Query Parameters](#query-parameters)
